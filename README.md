@@ -4,7 +4,7 @@ A small customer-relationship API: contacts and payroll records, built with ASP.
 
 ## Run it
 1. Install the .NET 10 SDK and PostgreSQL.
-2. Create a database called `crm` and set the connection string (see ROADMAP item 2 for the secrets setup):
+2. Create a database called `crm` and set the connection string (never commit it; the app stops at startup if it is missing). Or set the `ConnectionStrings__DefaultConnection` environment variable:
    `dotnet user-secrets set "ConnectionStrings:DefaultConnection" "Host=localhost;Database=crm;Username=postgres;Password=..." --project Crm`
 3. Apply migrations: `dotnet ef database update --project Crm`
 4. Start: `dotnet run --project Crm`

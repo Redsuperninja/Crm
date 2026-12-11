@@ -9,7 +9,9 @@ public class Program
     {
         var builder = WebApplication.CreateBuilder(args);
 
-        var connectionString = builder.Configuration.GetConnectionString("DefaultConnection");
+        var connectionString = builder.Configuration.GetConnectionString("DefaultConnection")
+            ?? throw new InvalidOperationException(
+                "ConnectionStrings:DefaultConnection is not set. Use dotnet user-secrets or the ConnectionStrings__DefaultConnection environment variable.");
 
         // Add services to the container.
         builder.Services.AddDbContext<CrmContext>(options =>
