@@ -4,8 +4,8 @@ One item = one branch = one small PR. Items are scheduled one per day.
 
 | # | Branch | What |
 |---|--------|------|
-| 1 | `docs/project-setup` | CONTRIBUTING, README, this roadmap |
-| 2 | `fix/config-secrets` | Take the DB password out of `appsettings.Development.json` (user-secrets / env var); fix `.gitignore` |
+| 1 done | `docs/project-setup` | CONTRIBUTING, README, this roadmap |
+| 2 done | `fix/config-secrets` | Take the DB password out of `appsettings.Development.json` (user-secrets / env var); fix `.gitignore` |
 | 3 | `fix/repositories` | Real `Update`/`Delete` (404 when missing), async methods, proper status codes |
 | 4 | `feat/validation-dtos` | Request DTOs with validation (email format, required names, salary >= 0) |
 | 5 | `feat/tests` | xUnit test project: repositories (in-memory/SQLite) and controllers |
